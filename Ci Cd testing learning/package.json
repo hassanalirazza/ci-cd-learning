@@ -1,0 +1,8 @@
+{
+  "name": "ci-cd-learning",
+  "version": "1.0.0",
+  "description": "A tiny shopping cart app used to learn CI/CD",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
