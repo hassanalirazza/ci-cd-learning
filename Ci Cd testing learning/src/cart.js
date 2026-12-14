@@ -12,7 +12,7 @@ function getTotal(items) {
 // Applies a discount code. "SAVE10" gives 10% off. Unknown codes give no discount.
 function applyDiscount(total, code) {
   if (code === "SAVE10") {
-    return total * 0.9;
+    return total * 0.8;
   }
   return total;
 }
